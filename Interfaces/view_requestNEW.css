@@ -1,0 +1,216 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/*------------------------------------------------------BAR-----------------------------------------------*/
+Bar
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    height: 50px;
+
+    background-color: rgb(128, 8, 72);
+}
+
+#Back
+{
+    width: 80px;
+    height: 20px;
+
+    margin-left: auto;
+}
+
+/*------------------------------------------------------CONTENT-----------------------------------------------*/
+
+Contents
+{
+    display: flex;
+    flex-direction: column;
+
+    padding: 10px;
+
+    gap: 10px;
+
+    background-color: rgb(152, 60, 100);
+    
+}
+
+Info
+{
+    display: flex;
+    flex-direction: row;
+
+    gap: 10px;
+
+    background-color: rgb(255, 255, 255);
+}
+
+Detail 
+{
+    font-size: 17px;
+    font-weight: 500;
+    color: white;
+
+    text-align: center;
+    
+    width: 80px;
+
+    background-color: rgba(193, 108, 143, 0.748);
+}
+
+#IssueField
+{
+    width: 500px;
+    height: 200px;
+
+    resize: none;
+}
+
+linkk
+{
+    text-decoration:underline ;
+}
+
+CommentSection
+{
+    display: flex;
+    flex-direction: row;
+
+    gap: 10px;
+}
+
+Comments
+{
+    background-color: rgba(193, 108, 143, 0.748);
+
+    width: 700px;
+    height: 200px;
+}
+
+Group
+{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    margin-top: 5px;
+    gap: 5px;
+}
+
+#CommentField
+{
+    width: 300px;
+    height: 100px;
+
+    resize: none;
+}
+
+Info:nth-child(6), Info:nth-child(7)
+{
+    background-color:rgba(193, 108, 143, 0.748);;
+}
+
+button {
+    background-color: #91969c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6c747e;
+}
+
+.buttons
+{
+    display: flex;
+    gap: 25px;
+}
+
+#Back
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+select 
+{
+    padding: 10px 15px;
+    font-size: 15px;
+    color: #333; 
+    border: 1px solid #ccc; 
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+select:focus 
+{
+    outline: none;
+    border-color: #4f5458;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+textarea 
+{
+    padding: 10px 15px; 
+    font-size: 15px;
+    font-family: inherit;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; 
+}
+
+textarea:focus 
+{
+    outline: none;
+    border-color: #7f8183; 
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+textarea::placeholder 
+{
+    color: #a09d9d;
+}
+
+button {
+    background-color: #eb9e9e;
+    color: white;
+    border: none;
+    padding: 3px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bf0c75;
+}
+
+.buttons
+{
+    display: flex;
+    gap: 25px;
+}
+
+#Back
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}

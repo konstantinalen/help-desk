@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <link rel="stylesheet" type="text/css" href="User Interface.css">
+        <script src="User Interface.js" defer></script>
+    </head>
+
+    <message id="message"> <delete id="cross">&#215</delete> <text id="txt"></text> <timebar id="bar"/> </message>
+
+    <body>
+        <Bar>
+
+            <button type="button" onclick="location.href = 'Issue History UI.html'" name="ViewIssues" id="ViewIssues">View Issues</button>
+
+            <button type="button" name="ViewProfile" id="ViewProfile" onclick="location.href = 'Profile View.html'">View Profile</button>
+
+            <Text id="Welcoming"></Text>
+ 
+            <button type="button" name="LogOut" id="LogOut">Log Out</button>
+
+        </Bar>
+
+        <Contents>
+
+            <AnnouncementField>
+                <p id ="PA">ANNOUNCEMENTS</p>
+
+                <AnnouncementTable id="announcements"></AnnouncementTable>
+
+            </AnnouncementField> 
+            
+            <IssueSubmission id="IssueSubmission">
+                <p id="PI">ISSUE SUBMISSION</p>
+
+                <select id="Category" required>
+                    <option value="" disabled selected>Choose a category...</option>
+                    <option value="Software Issue">Software Issue</option>
+                    <option value="Hardware Issue">Hardware Issue</option>
+                    <option value="System Access Issue">System Access Issue</option>
+                    <option value="Networking Issue">Networking Issue</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <input type="text" id="title" name="title" placeholder="Title" required>
+
+                <SubmissionForm>
+                    <textarea name="IssueTextField" id="IssueTextField" placeholder="Write down the issue you wish to submit..." required> </textarea>
+                    <Photos> 
+
+                        <Tit class="Uploaded">Uploaded Pictures</Tit>
+
+                        <Wrapper id="Filewrapper">
+
+                        </Wrapper>
+
+                        <input type="file" id="Upload" accept="image/*"> 
+                    </Photos>
+                </SubmissionForm>
+
+                <button type="submit" id="SubIss"> Submit Issue </button>
+        
+            </IssueSubmission>
+
+        </Contents>
+
+        <div id="announcementFull" class="fullAnn">
+            <div class="fullAnnContent">
+                <span class="close_btn" onclick="closeAnnouncement()">&times;</span>
+                
+                <div id="fullAnnImage" style="text-align: center; margin-bottom: 20px;">
+                    </div>
+
+                <h2 id="fullAnnTitle" style="font-family: 'Segoe UI', sans-serif; color: #333;"></h2>
+                <hr>
+                <p id="fullAnnDesc" style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #555; white-space: pre-wrap;"></p>
+            </div>
+        </div>
+
+    </body>
+
+</html>

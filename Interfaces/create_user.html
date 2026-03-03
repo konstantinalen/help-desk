@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="create_user.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="create_user.css">
+    </head>
+
+    <message id="message"> <delete id="cross">&#215</delete> <text id="txt"></text> <timebar id="bar"/> </message>
+
+    <body>
+
+        <Bar>
+
+            <logo>Help Desk</logo>
+            <button onclick="location.href = 'check_users.html';" type="button" name="Back" id="Back">Back</button>
+
+        </Bar>
+
+        <Contents>
+
+            <AddUserField>
+
+                <form id="add_user">
+                    <Tittle>Add User</Tittle>
+
+                    <Detail>
+                        <label>Name</label>
+                        <input id="name" name="name" required>
+                    </Detail>
+                        
+                    <Detail>
+                        <label>Surname</label>
+                        <input id="surname" name="surname" required>
+                    </Detail>
+                        
+                    <Detail>
+                        <label>Country</label>
+                        <select id="country" name="country" required></select>
+                    </Detail>
+                        
+                    <Detail>
+                        <label>City</label>
+                        <select id="city" name="city" required>
+                            <option value=" " selected hidden>Select a City</option>
+                        </select><br>
+                    </Detail>
+
+                    <Detail>
+                        <label>Address</label>
+                        <input id="address" name="address" required>
+                    </Detail>
+
+                    <Detail>
+                        <label>Email</label>
+                        <input id="email" name="email" type="email" onblur="CheckEmail()" required>
+                    </Detail>
+
+                    <Detail>
+                        <label>Username</label>
+                        <input id="username" name="username" required>
+                    </Detail>
+
+                    <Detail>
+                        <label>Password</label>
+                        <input id="password" name="password" type="password" required>
+                    </Detail>
+
+                    <Detail>
+                        <label>Role</label>
+                        <select id="role">
+                            <option value="admin">admin</option>
+                            <option value="user">user</option>
+                            <option value="technician">technician</option>
+                        </select>
+                    </Detail>
+
+                    <button type="submit" name="add" id="add">ADD</button>
+                </form>
+
+            </AddUserField>
+
+        </Contents>
+    </body>
+</html>
+

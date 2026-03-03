@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="Admin Interface.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="Admin Interface.css">
+    </head>
+
+    <body>
+
+        <Bar>
+
+            <logo>Help Desk</logo>
+
+            <WelcomeMsg id="Welcoming">WELCOME BACK Y/N!</WelcomeMsg>
+
+            <button onclick="location.href = 'check_users.html';" name="view_user" id="view_user">VIEW USERS</button>
+            <button onclick="location.href = 'Profile View.html';" name="view_profile" id="view_profile">VIEW PROFILE</button>
+            <button name="log_out" id="log_out">LOG OUT</button>
+
+        </Bar>
+
+        <Contents>
+            
+            <AnnouncementField>
+
+                <Tittle id="PA">Announcements</Tittle>
+
+                <anouncements id="announcements"></anouncements>
+
+            </AnnouncementField>
+
+            <b><button onclick="location.href = 'create_announcement.html';" name="create_announcement" id="create_announcement">Create Announcement</button></b>
+
+            <IssuesField id="Iss">
+
+                <h2 style="margin-top: 30px;" id="PI" >Issue Priority Setting</h2>
+
+                <table>
+                
+                    <tr>
+                        <th> PRIORITY </th>
+                        <th style="padding-right: 40px;">ISSUES</th>
+                        <th></th>
+                        <th>STATE</th>
+                        <th>TECHNICIAN</th>
+                        <th> Change Priority</th>
+                    </tr>
+
+                    <tbody id="issuesTable"></tbody>
+
+                </table>
+
+                <h2 style="margin-top: 30px;" id="PC" >Category Priority Setting</h2>
+
+                <table style="margin-top: 20px;">
+
+                    <tr>
+                        <th> Default Priority </th>
+                        <th> Categories </th>
+                        <th> Change Priority </th>
+                    </tr>
+
+                    <tbody id="catTable"></tbody>
+
+                </table>
+                
+            </IssuesField>
+
+        </Contents>
+
+        <div id="announcementFull" class="fullAnn">
+            <div class="fullAnnContent">
+                <span class="close_btn" onclick="closeAnnouncement()">&times;</span>
+                
+                <div id="fullAnnImage" style="text-align: center; margin-bottom: 20px;">
+                    </div>
+
+                <h2 id="fullAnnTitle" style="font-family: 'Segoe UI', sans-serif; color: #333;"></h2>
+                <hr>
+                <p id="fullAnnDesc" style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #555; white-space: pre-wrap;"></p>
+            </div>
+        </div>
+
+    </body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="edit_user.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="edit_user.css">
+    </head>
+
+    <message id="message"> <delete id="cross">&#215</delete> <text id="txt"></text> <timebar id="bar"/> </message>
+
+    <body>
+
+        <Bar>
+
+            <button onclick="location.href = 'check_users.html';" type="button" name="Back" id="Back">Back</button>
+
+        </Bar>
+
+        <Contents>
+
+            <PhotoField>
+
+                <Photo> </Photo>
+
+            </PhotoField>
+
+            <InfoField>
+
+                <Detail>
+
+                    <Tittle>Name</Tittle>
+
+                    <D>
+
+                        <text class="personal_info" contenteditable="false" id="name"></text>
+
+                        <svg class="edit_icon" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+
+                <Detail>
+
+                    <Tittle>Surname</Tittle>
+
+                    <D>
+
+                        <text class="personal_info" contenteditable="false" id="surname"></text>
+
+                        <svg class="edit_icon" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+                
+                <Detail>
+
+                    <Tittle>Country</Tittle>
+
+                    <D>
+
+                        <text class="personal_info" contenteditable="false" id="country"></text>
+
+                        <select id="country_select" class="hidden">
+                            <option value="">Loading...</option>
+                        </select>
+
+                        <svg class="edit_icon" id="edit_country_btn" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+
+                <Detail>
+
+                    <Tittle>City</Tittle>
+
+                    <D>
+                        <text class="personal_info" contenteditable="false" id="city"></text>
+
+                        <select id="city_select" class="hidden" disabled>
+                            <option value="">Select country first</option>
+                        </select>
+
+                        <svg class="edit_icon" id="edit_city_btn" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+
+                <Detail>
+
+                    <Tittle>Address</Tittle>
+
+                    <D>
+
+                        <text class="personal_info" contenteditable="false" id="address"></text>
+
+                        <svg class="edit_icon" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+
+                <Detail>
+
+                    <Tittle>Email</Tittle>
+
+                    <D>
+                        <text class="personal_info" contenteditable="false" type="email" id="email"></text>
+
+                        <svg class="edit_icon" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+                    </D>
+
+                </Detail>
+
+                <Detail>
+
+                    <Tittle>Username</Tittle>
+
+                    <D>
+                        <text class="personal_info" contenteditable="false" id="username"></text>
+
+                        <svg class="edit_icon" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+
+                <Detail>
+
+                    <Tittle>Password</Tittle>
+
+                    <D>
+                        <text class="personal_info" contenteditable="false" type="password" id="password"></text>
+
+                        <svg class="edit_icon" viewBox="0 0 24 24" width="18" height="18" fill="#777">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+
+                    </D>
+
+                </Detail>
+
+                <Detail>
+                    
+                    <Tittle>Role</Tittle>
+
+                    <select id="role">
+                        <option value="user">user</option>
+                        <option value="admin">admin</option>
+                        <option value="technician">technician</option>
+                    </select>
+
+                </Detail>
+
+                <buttons>
+
+                    <button name="save" id="save">Save</button>
+
+                    <button name="delete" id="delete">Delete</button>
+                    
+                </buttons>
+
+            </InfoField>
+
+        </Contents>
+
+    </body>
+</html>

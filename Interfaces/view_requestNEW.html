@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="view_requestNEW.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="view_requestNEW.css">
+    </head>
+
+    <body>
+
+        <Bar>
+
+            <button type="button" name="Back" id="Back">Back</button>
+
+        </Bar>
+
+        <Contents>
+
+            <Info>
+                <Detail>From</Detail>
+                <text id="from"></text>
+            </Info>
+
+            <Info>
+                <Detail>Title</Detail>
+                <text id="title"></text>
+            </Info>
+
+            <Info>
+                <Detail>Details</Detail>
+                <textarea name="IssueField" id="IssueField" disabled></textarea>
+            </Info>
+
+            <Info>
+                <Detail>Category</Detail>
+                <text id="category"></text>
+
+            </Info>
+
+            <Info>
+                <Detail>Pictures</Detail>
+
+                <PhotoLinks></PhotoLinks>
+
+            </Info>
+
+            <Info>
+                <Detail>Comments</Detail>
+
+                <CommentSection>
+
+                    <Comments>
+
+                    </Comments>
+
+                    <Group>
+
+                        <textarea name="CommentField" id="CommentField" placeholder="Comment..."></textarea>
+
+                        <select id="state">
+                            <option value="New">New</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Resolved">Resolved</option>
+                        </select>
+
+                        <button type="button" id="commentSubmit">Send</button>
+
+                    </Group>
+
+                </CommentSection>
+
+            </Info>
+
+            <Info>
+                <Detail>Select</Detail>
+
+                <select id="technician" required></select>
+
+                 <button type="button" id="techSubmit">Submit</button>
+            </Info>
+            
+        </Contents>
+
+    </body>
+</html>

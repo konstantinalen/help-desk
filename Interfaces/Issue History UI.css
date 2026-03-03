@@ -1,0 +1,172 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+}
+
+/*------------------------------------------------------BAR-----------------------------------------------*/
+Bar
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    height: 50px;
+
+    background-color: rgb(128, 8, 72);
+}
+
+#Back
+{
+    width: 80px;
+    height: 20px;
+
+    margin-left: auto;
+}
+
+/*------------------------------------------------------CONTENT-----------------------------------------------*/
+
+Contents
+{
+    display: flex;
+    flex-direction: column;
+}
+
+/*------------------------------------InProgressField-------------------------------*/
+#PP
+{
+    font-size: 25px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+    font-weight: 400;
+
+    color: rgb(85, 6, 48);
+}
+
+InProgressField
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+
+    background-image: url("/images/System/Help\ desk\ image.jpg");
+}
+
+InProgressTable
+{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    border: #99075c solid 4px;
+    border-radius: 10px;
+    padding:10px ;
+    gap: 10px;
+
+    width: 800px;
+    height: 300px;
+
+    overflow-y: auto;
+}
+
+#issuesInProgress
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+    color: #700343;
+    text-align: center;
+}
+
+/*------------------------------------HistoryField-------------------------------*/
+
+#PH
+{
+    font-size: 25px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+    font-weight: 400;
+
+    color: #ffffff;
+}
+
+HistoryField
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+
+    background-color: rgb(134, 28, 84);
+}
+
+HistoryTable
+{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    border: #99075c solid 4px;
+    border-radius: 10px;
+    padding:10px ;
+    gap: 10px;
+
+    width: 800px;
+    height: 300px;
+
+    overflow-y: auto;
+}
+
+#resolvedIssues
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+    color: #700343;
+    text-align: center;
+}
+
+/*------------------------------------HistoryField-------------------------------*/
+
+Issue
+{
+    background-color: #eed4d4;
+    height: 40px;
+    border: #c46a83 solid;
+    padding: 5px;
+
+    flex-shrink: 0;
+}
+
+Issue:hover
+{
+    background-color: #e7b2b2;
+}
+
+button {
+    background-color: #eb9e9e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bf0c75;
+}
+
+.buttons
+{
+    display: flex;
+    gap: 25px;
+}
+
+#Back
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}

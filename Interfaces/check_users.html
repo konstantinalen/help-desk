@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="check_users.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="check_users.css">
+    </head>
+
+    <body>
+
+        <Bar>
+
+            <logo>Help Desk</logo>
+            
+            <button onclick="location.href = 'Admin Interface.html';" type="button" name="Back" id="Back">Back</button>
+
+        </Bar>
+
+        <Contents>
+
+            <UserRequestsField>
+
+                <h3>User Requests</h3>
+
+                </UserRequestsTable>
+
+                    <table>
+
+                        <tr>
+                            <th>Name</th>
+                            <th>Surname</th>
+                            <th>Email</th>
+                            <th>Actions</th>
+                        </tr>
+                       
+                        <tbody id="users_request_table"></tbody>
+                        
+                    </table>
+
+                </UserRequestsTable>
+
+            </UserRequestsField>
+
+            <Users>
+
+                <UsersField>
+
+                    <h3>Users</h3>
+
+                    <UsersTable>
+
+                        <table>
+
+                            <tr>
+                                <th>Name</th>
+                                <th>Surname</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Actions</th>
+                            </tr>
+                        
+                            <tbody id="users_table"></tbody>
+                            
+                        </table>
+
+                    </UsersTable>
+
+                    <b><button name="create_user" id="create_user" onclick="location.href = 'create_user.html';">CREATE USER</button></b>
+
+                </UsersField>
+
+            </Users>
+            
+        </Contents>
+
+    </body>
+</html>

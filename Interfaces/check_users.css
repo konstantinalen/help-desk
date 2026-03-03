@@ -1,0 +1,167 @@
+html,body
+{
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+}
+
+/*------------------------------------------------------BAR-----------------------------------------------*/
+Bar
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 50px;
+    background-color: rgb(128, 8, 72);
+}
+
+logo
+{
+    font-size: 25px;
+    font-weight: 500;
+    color: white;
+    letter-spacing: 6px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#Back
+{
+    width: 80px;
+    height: 20px;
+
+    margin-left: auto;
+}
+
+/*------------------------------------------------------CONTENT-----------------------------------------------*/
+
+Contents
+{
+    display: flex;
+    flex-direction: column;
+
+    background-image: url("/images/System/Help\ desk\ image.jpg");
+
+    flex: 1;
+}
+
+h3
+{
+    font-size: 25px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+/*------------------------------------Users, UserRequestsField-------------------------------*/
+
+
+UserRequestsField, UsersField
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+
+UsersTable
+{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    padding:5px ;
+    gap: 10px;
+    width: 800px;
+    height: fit-content;
+    overflow-y: auto;
+}
+
+b
+{
+    display: flex;
+    justify-content: end;
+
+    width: 57.5%
+}
+table
+{
+    background-color: rgb(255, 255, 255);
+    width: 800px;
+    height: 100px;
+    overflow-y: auto;
+}
+
+th
+{
+    background-color:rgb(134, 28, 84);
+    color: #ffffff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+}
+
+td, th
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 15px;
+}
+
+tr:nth-child(odd) {
+  background-color:#ffedf4; 
+}
+
+tr:hover {background-color: #fddeeb;}
+
+#create_user
+{
+    margin-left: 38.5%;
+    margin-top: 10px;
+}
+
+User
+{
+    text-align:left;
+}
+
+#accept
+{
+    margin-left: 80%;
+}
+
+User:nth-child(odd) {
+  background-color: #dbdada; 
+}
+
+button {
+    background-color: #eb9e9e;
+    color: white;
+    border: none;
+    padding: 3px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bf0c75;
+}
+
+.buttons
+{
+    display: flex;
+    gap: 25px;
+}
+
+#Back
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}

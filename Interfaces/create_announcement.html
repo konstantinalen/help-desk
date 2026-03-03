@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="create_announcement.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="create_announcement.css">
+    </head>
+
+    <message id="message"> <delete id="cross">&#215</delete> <text id="txt"></text> <timebar id="bar"/> </message>
+
+    <body>
+
+        <Bar>
+
+            <button onclick="location.href = 'Admin Interface.html';" type="button" name="Back" id="Back">Back</button>
+
+        </Bar>
+
+        <Contents>
+            <Tittle>Create an Announcement</Tittle>
+
+            <CreationField>
+                
+                <Detail>
+                    <DeT> <Tit>Title</Tit> </DeT>
+                    <DeI><input type="text" id="title" name="title" required></DeI>
+                </Detail>
+
+                <Detail>
+                    <DeT> <Tit>Announcement</Tit> </DeT>
+                    <DeI><textarea type="text" id="announcement" name="announcement" required></textarea></DeI>
+                </Detail>
+
+                <Detail>
+                    <input class="Pictures" id="pictures" type="file" accept="image/*">
+                </Detail>
+
+                <button type="submit" id="create_ann">Create Announcement</button>
+
+            </CreationField>
+
+        </Contents>
+    </body>
+</html>
+

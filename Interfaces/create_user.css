@@ -1,0 +1,187 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+}
+
+/*------------------------------------------------------BAR-----------------------------------------------*/
+Bar
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    height: 50px;
+
+    background-color: rgb(128, 8, 72);
+}
+
+logo
+{
+    font-size: 25px;
+    font-weight: 500;
+    color: white;
+    letter-spacing: 6px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*--------------------------------------------------MESSAGE DISPLAY-------------------------------------------*/
+message
+{
+    background-color: rgb(255, 228, 239);
+    border: solid 2px;
+    border-color: rgb(218, 120, 120) ;
+    opacity: 0.8;
+
+    width: 300px;
+    height: 100px;
+
+    position: fixed;
+    z-index: 9999;
+
+    left: 50%;
+    transform: translate(-50%);
+
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+    color: rgb(122, 0, 0);
+
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+
+    display: none;
+}
+
+#cross
+{
+    width: 100%;
+    height: 23px;
+    font-size: 22px;
+    
+    display: flex;
+    justify-content: end;
+
+    cursor: pointer;
+
+}
+
+timebar
+{
+    width: 100%;
+    height: 2px;
+
+    background-color: rgb(158, 69, 226);
+    margin-top: auto;
+
+    transition: width linear;
+}
+
+/*------------------------------------------------------CONTENT-----------------------------------------------*/
+Contents
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-image: url("/images/System/Help\ desk\ image.jpg");
+    height: fit-content;
+    padding: 30px;
+}
+
+/*------------------------------------------------------Add User Field-----------------------------------------------*/
+form
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:white;
+    height: fit-content;
+    width: 500px;
+    gap:30px;
+    padding: 30px;
+}
+
+Detail
+{
+    display: flex;
+    flex-direction: column;
+    padding: 3px;
+    height:45px;
+    width:200px;
+    background-color: rgb(128, 8, 72);
+    align-items: start;
+}
+
+label
+{
+    font-size: 20px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+input
+{
+    height:20px;
+    width:190px;
+    margin-left: 1px;
+}
+
+select
+{
+    height:20px;
+    width:198px;
+    margin-left: 1px;
+}
+
+Tittle
+{
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+button {
+    background-color: #eb9e9e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bf0c75;
+}
+
+.buttons
+{
+    display: flex;
+    gap: 25px;
+}
+
+#Back
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: end;
+    margin-left: auto;
+    line-height: 1;
+}
+
+buttons
+{
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+}

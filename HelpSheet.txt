@@ -1,0 +1,29 @@
+Το venv το χρειαζόμαστε για να φτιάξουμε στο τέλος το requirement.txt, το οποίο χρειάζεται για να αποθηκεύσει στο τέλος όλες τις βιβλιοθήκες που χρειάζεται η εργασία.
+
+Πριν ξεκινήσεις κάνε activate venv στο τερματικό
+
+venv\Scripts\activate
+
+Άμα θες να κατεβάσεις βιβλιοθήκη, αφού έχεις κάνει το από πάνω γράψε
+πχ το fastapi
+
+pip install fastapi
+
+Άμα θες να φτιάξεις venv (σε περίπτωση που έσβησες αυτό που έχουμε ήδη) γράφεις 
+
+python -m venv venv
+
+Εφόσον έκανες activate venv, τρέξε την εργασία
+
+uvicorn app.main:app --reload
+
+Και στο Browser συνδέεσαι στο
+http://127.0.0.1:8000/Interfaces/<όνομα html>
+
+Για την δημιουργία του requirements.txt, γράφουμε :
+
+pip freeze > requirements.txt
+
+Και για να εγκαταστήσουμε τις βιβλιοθήκες του requirements.txt γράφουμε : 
+
+pip install -r requirements.txt
